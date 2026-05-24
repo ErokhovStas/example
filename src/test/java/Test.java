@@ -12,7 +12,7 @@ public class SearchTests {
         Configuration.holdBrowserOpen = true;
 
         open("https://www.google.com/");
-        $("[name=q]").setValue("wey").pressEnter();
+        $("[name=q]").setValue("wey07").pressEnter();
     }
 
 }
